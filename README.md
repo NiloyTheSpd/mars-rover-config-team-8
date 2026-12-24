@@ -1,6 +1,6 @@
 # Mars Rover Configuration Management
 
-Team: mars-rover-config-team-01
+Team: mars-rover-config-team-8
 Role: Team leader / owner (NiloyTheSpd)
 
 ## Configuration file
