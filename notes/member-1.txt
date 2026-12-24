@@ -1,0 +1,1 @@
+Member 1: Switch rover navigation to Autonomous mode for the navigation update.
