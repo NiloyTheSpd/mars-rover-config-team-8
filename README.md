@@ -10,7 +10,7 @@ Role: Team leader / owner (NiloyTheSpd)
 
 | Member | Branch | Required modification |
 |--------|--------|-----------------------|
-| 1 (Leader) | navigation-update | Navigation Mode: Autonomous |
+| 1 (Leader, NiloyTheSpd) | navigation-update | Navigation Mode: Autonomous |
 | 2 | mobility-update | Maximum Speed: 8 km/h |
 | 3 | communication-update | Communication Range: 1000 m |
 | 4 | safety-update | Maximum Speed: 3 km/h |
